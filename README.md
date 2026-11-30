@@ -17,3 +17,6 @@ A simple Streamlit app showing movie data from [The Movie Database (TMDB)](https
    ```
    $ streamlit run streamlit_app.py
    ```
+
+## Fork
+[![Fork this repository](https://img.shields.io/badge/Fork-this%20repo-2ea44f?logo=github)](https://github.com/OperationsResearchBit/movies-dataset/fork)
